@@ -50,6 +50,11 @@ export default function Collaborate() {
         <h2>Tell us about your idea</h2>
         <p>Share who you are, what you want to promote and when.</p>
         <a className="button gold" href={mail}>Send an enquiry</a>
+        {" "}
+        <a className="button" target="_blank" rel="noreferrer"
+          href={`https://mail.google.com/mail/?view=cm&fs=1&to=${email}&su=Collaboration%20enquiry`}>
+          Open in Gmail
+        </a>
         <p>{email}</p>
       </section>
     </main>
