@@ -50,6 +50,7 @@ export default function Home() {
           <h2>നമ്മുടെ കഥ</h2>
           <p>Some pages never replied to our messages or reposted our photos. So we made a page that would.</p>
           <p className="hand">13 Jan 2021 → 1K → 20K → 42.8K</p>
+          <a className="button" href="/about">Read our story</a>
         </div>
       </section>
 
