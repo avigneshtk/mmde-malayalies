@@ -1,13 +1,16 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "മ്മ്ടെ മലയാളീസ്",
-  description: "Kerala photography and videography: food, culture and reels.",
+  title: "MMDE Malayalies",
+  description: "A home for Kerala's photos, stories and reels.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="ml">
+      <head>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;700;800&family=Chilanka&display=swap" />
+      </head>
       <body>{children}</body>
     </html>
   );
