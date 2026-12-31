@@ -20,7 +20,7 @@ export default function Home() {
     <main>
       <nav className="nav">
         <img src="/images/logo.jpg" alt="MMDE Malayalies logo" />
-        <a className="button gold" href="#work">Work with us</a>
+        <a className="button gold" href="/collaborate">Work with us</a>
       </nav>
 
       <header className="wrap">
@@ -56,7 +56,7 @@ export default function Home() {
       <section id="work" className="work">
         <h2>Work with us</h2>
         <p>For brands, colleges, businesses and creators.</p>
-        <a className="button gold" href={instagram}>Message us</a>
+        <a className="button gold" href="/collaborate">See how we collaborate</a>
       </section>
     </main>
   );
