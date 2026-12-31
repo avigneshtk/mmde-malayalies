@@ -1,4 +1,5 @@
 import "./globals.css";
+import Animations from "./animations";
 
 export const metadata = {
   title: "MMDE Malayalies",
@@ -11,7 +12,10 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;700;800&family=Chilanka&display=swap" />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Animations />
+      </body>
     </html>
   );
 }

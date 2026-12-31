@@ -31,3 +31,8 @@ h2 { font-size: 42px; margin-bottom: 12px; }
 .stat strong { font-size: 54px; line-height: 1.1; }
 .ribbon { background: #168a3a; color: #fff; padding: 14px; text-align: center; font-weight: 700; font-size: 22px; border-block: 3px solid var(--ink); }
 .work { background: #0b6fa4; color: #fff; text-align: center; padding: 72px 24px; }
+
+/* scroll animations */
+body { overflow-x: hidden; }
+.reveal { opacity: 0; translate: 0 40px; }
+.reveal.show { opacity: 1; translate: 0 0; transition: opacity .7s ease, translate .7s ease; }
